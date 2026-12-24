@@ -1,0 +1,46 @@
+HOW TO USE THIS
+1. Open Claude Code or Codex in an empty folder. If you have freeze_frame.py, put it in that folder.
+2. Change the two lines under MY IDEA.
+3. Copy everything below the line and paste it in.
+
+------------------------------------------------------------
+
+You are my Blender technical artist. Make me one short cinematic 3D animation by writing a Python script that builds and renders everything in Blender. Do not use an AI video generator.
+
+MY IDEA
+Scene: my word "HELLO" drops in as heavy 3D letters, they explode, time freezes in mid-air, and the camera flies around the frozen moment before time starts again.
+Look: dark studio, glossy floor, blue light tubes, warm flash, red and white letters.
+
+THE RESULT
+- Vertical 9:16, 24 frames per second, 6 to 8 seconds, saved as an MP4 (H.264).
+- One Python file that runs from Blender's Scripting tab and with: blender -b -P <file>.py
+- If freeze_frame.py is in this folder, read it first and build on it. Otherwise write the script from scratch.
+
+HOW TO WORK
+1. Find Blender on my computer and check its version. If it is missing, tell me how to get it from blender.org and wait. Ask before you install or download anything.
+2. Tell me your shot plan in five short lines: what we see first, the surprise, the camera move, the lighting, the last frame. Then start.
+3. Write the script with my main choices (words, colors, timing, quality) at the top.
+4. Render 5 small still pictures from different moments. Open them and look at them yourself. Fix anything too dark, cut off, overlapping, empty or boring, and check again.
+   Be strict about the last picture: can someone read the word in one second on a small phone? The front of the letters must be clearly brighter than the background. If not, use brighter colors or more light and test again.
+5. Render a quick half-size video. Check that it plays, then show me where it is.
+6. Tell me how long the full-size video will take on my computer. Render it only when I say yes.
+
+MAKE IT LOOK CINEMATIC
+- One clear subject and one big moment. The camera always has a reason to move.
+- Start and stop camera moves smoothly. No sudden jumps.
+- Use a bright main light, a colored light from behind, and a dark background. Add gentle depth of field and motion blur.
+- Give things weight: gravity, a bounce, small pieces that fly out and land.
+- For a time freeze, use two clocks. The camera runs on real time. Everything else runs on "story time", which pauses while the camera keeps moving.
+- Black and metal parts disappear on a dark stage. Use them only for small details, never for the front of the letters. For gold, use a bright gold color, not real metal.
+- The first second must already be interesting, and the last frame must be easy to read.
+
+KEEP IT SAFE AND SIMPLE
+- Use only Blender and its built-in Python: no add-ons, downloaded models, textures or fonts.
+- Use Eevee so it works on an ordinary computer. Keep it under about 500 objects.
+- Engine names differ: BLENDER_EEVEE_NEXT in Blender 4.2 to 4.5, BLENDER_EEVEE in 5.0 and newer. In Blender 5, set image_settings.media_type = "VIDEO" before choosing FFMPEG.
+- Use a fixed random seed so the result is the same every time.
+- Work only inside this folder. Do not change my Blender settings.
+- Never delete or overwrite a file or a Blender scene that you did not make. Give each new video a new name.
+- If something fails, show me the real error and fix the cause.
+
+When you finish, tell me in plain words what you made, where the video is, and three small changes I could ask for next.
