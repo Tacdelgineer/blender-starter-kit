@@ -7,12 +7,25 @@ Your word drops in, explodes, **time stops**, and the camera flies around it.
 
 **[Download the ZIP](https://github.com/Tacdelgineer/blender-starter-kit/releases/latest/download/blender-starter-kit.zip)** (free, no account needed)
 
+## AI Quick Start
+
+Open Claude Code or Codex in an empty folder. Paste this, with your own idea at the end:
+
+```
+Make me a short Blender animation with https://github.com/Tacdelgineer/blender-starter-kit. Read its AGENTS.md first and follow it. My idea: the word BOOM in gold letters, with purple lights.
+```
+
+Your agent downloads the kit, checks that you have Blender (and helps you get it if you don't), makes a quick preview, checks it, and tells you where the video is saved. It asks before it installs anything or renders the full-size video.
+
+No AI agent? Follow the steps in [Make the video](#make-the-video-no-coding) below.
+
 ## What's inside
 
 | File | What it is |
 |---|---|
 | `freeze_frame.py` | The whole animation in one file |
 | `PROMPT.txt` | A prompt to copy into Claude Code or Codex, to change it or make something new |
+| `AGENTS.md` | Instructions your AI agent reads by itself |
 | `preview.mp4`, `preview.gif` | What you should get |
 
 You need **Blender 4.2 or newer**, free from [blender.org](https://www.blender.org/download/). No paid tools, add-ons or downloads. The AI helper is optional.
@@ -39,13 +52,11 @@ This makes a quick half-size video. For full size (1080 x 1920), set **Resolutio
 - Pressing **Run** again replaces the kit's scene, including changes you made to it by hand. To keep a version, rename the scene first.
 - If you save the Blender file and open it later, press **Run** again before you render. That turns the new-file-name protection back on.
 
-## Make it yours with AI
+## Change it with AI
 
-1. Open Claude Code or Codex in this folder.
-2. Open `PROMPT.txt`, write your own idea under MY IDEA, and paste the prompt in.
-3. Look at the test pictures it makes and say what you'd change, like you would to a person: "closer", "darker", "make it heavier".
+The [AI Quick Start](#ai-quick-start) is the shortest way. For more control, open Claude Code or Codex in this folder, write your idea under MY IDEA in `PROMPT.txt`, and paste the prompt in.
 
-AI results differ every time, so expect a few rounds. These tools may need a paid plan.
+Then look at the test pictures and say what you'd change, like you would to a person: "closer", "darker", "make it heavier". AI results differ every time, so expect a few rounds. These tools may need a paid plan.
 
 ## Faster way, with a command
 
